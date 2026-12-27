@@ -12,7 +12,7 @@ It uses the `cubecoders/ampbase:wine-stable` container, AMP picks that by itself
 
 The port is UDP 30100 unless AMP gives you another one. Open it in your firewall/router.
 
-To install, add the repo to AMP ([how](README.md)), create an instance from **PForesholm / Wreckfest 2 Linux (Mods)**, run Update and start it.
+To install, add the repo to AMP ([how](README.md)), create an instance from **Wreckfest 2 Linux (Mods) - PForesholm**, run Update and start it.
 
 ## Mods
 
