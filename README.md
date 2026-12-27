@@ -5,6 +5,7 @@ Templates for [CubeCoders AMP](https://cubecoders.com/AMP). I do this as a hobby
 | Game | Name in AMP | OS |
 |---|---|---|
 | [Wreckfest 2](wreckfest2modded.md) | Wreckfest 2 Linux (Mods) - PForesholm | Linux |
+| [Wreckfest 1](wreckfest1linux.md) | Wreckfest 1 Linux (Console) - PForesholm | Linux |
 
 Made and tested on AMP 2.
 
