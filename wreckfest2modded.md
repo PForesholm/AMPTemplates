@@ -17,7 +17,7 @@ To install, add the repo to AMP ([how](README.md)), create an instance from **Wr
 ## Mods
 
 1. Stop the server
-2. Configuration > Updates > Steam Workshop, paste your Steam Web API key ([get it here](https://steamcommunity.com/dev/apikey) and don't share it)
+2. Configuration > Updates > Steam Workshop, paste your Steam Web API key.
 3. Store (Beta) > Steam Workshop, install the mods you want
 4. Run Update
 5. Start the server and race!
