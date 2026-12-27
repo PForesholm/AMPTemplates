@@ -6,6 +6,8 @@ Templates for [CubeCoders AMP](https://cubecoders.com/AMP). I do this as a hobby
 |---|---|---|
 | [Wreckfest 2](wreckfest2modded.md) | Wreckfest 2 Linux (Mods) - PForesholm | Linux |
 
+Made and tested on AMP 2.
+
 ## Adding these to AMP
 
 Go to Configuration > Instance Deployment > Configuration Repositories and add `PForesholm/AMPTemplates:main`. Hit Fetch, refresh the browser and the templates show up when you create an instance.
