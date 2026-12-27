@@ -1,0 +1,34 @@
+[
+    {
+        "UpdateStageName": "Rotate Server Log",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"cd \\\"$1\\\" || exit 1; if [[ -f server.log ]]; then mv -f server.log server.previous.log; fi\" \"wf2\" \"{{$FullBaseDir}}server_data\"",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Install Workshop Mods",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"src=\\\"$1workshop\\\"; dst=\\\"$2mods\\\"; state=\\\"$1workshop-installed.txt\\\"; re=\\\"^[A-Za-z0-9_-][A-Za-z0-9._ -]*$\\\"; declare -A names; mkdir -p \\\"$src\\\" \\\"$dst\\\" && touch \\\"$state\\\" || exit 1; IFS=\\\",;\\\" read -ra pairs <<< \\\"$3\\\"; for p in \\\"${pairs[@]}\\\"; do read -r p <<< \\\"$p\\\"; if [[ -z \\\"$p\\\" ]]; then continue; fi; read -r id <<< \\\"${p%%=*}\\\"; read -r name <<< \\\"${p#*=}\\\"; if [[ ! \\\"$id\\\" =~ ^[0-9]+$ || \\\"$p\\\" != *=* || ! \\\"$name\\\" =~ $re ]]; then echo \\\"WARNING: $p is not in the form WorkshopID=folder, skipping it\\\"; continue; fi; names[$id]=\\\"$name\\\"; done; while IFS= read -r n; do if [[ \\\"$n\\\" =~ $re ]]; then rm -rf \\\"$dst/$n\\\"; fi; done < \\\"$state\\\"; : > \\\"$state\\\"; for d in \\\"$src\\\"/*/; do if [[ ! -f \\\"${d}modinfo.modi\\\" ]]; then continue; fi; id=\\\"$(basename \\\"$d\\\")\\\"; name=\\\"${names[$id]}\\\"; if [[ -z \\\"$name\\\" ]]; then name=\\\"$id\\\"; fi; if [[ -e \\\"$dst/$name\\\" ]]; then echo \\\"WARNING: mods/$name was put there by hand, so Workshop mod $id is not installed over it\\\"; continue; fi; echo \\\"$name\\\" >> \\\"$state\\\"; cp -al \\\"$d\\\" \\\"$dst/$name\\\" 2>/dev/null || { rm -rf \\\"$dst/$name\\\"; cp -r \\\"$d\\\" \\\"$dst/$name\\\"; } || exit 1; find \\\"$dst/$name\\\" -name \\\".*\\\" -type f -delete; echo \\\"Workshop mod $id installed as mods/$name\\\"; done\" \"wf2\" \"{{$FullRootDir}}\" \"{{$FullBaseDir}}\" \"{{WorkshopNames}}\"",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Mod List",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"cd \\\"$1\\\" || exit 1; mode=\\\"$2\\\"; list=\\\"$3\\\"; if [[ \\\"$mode\\\" == manual ]]; then echo \\\"Mods: modlist.json is left as it is\\\"; exit 0; fi; mkdir -p mods server_data || exit 1; names=(); out=\\\"\\\"; q=\\\"$(printf \\\"%b\\\" \\\"\\x22\\\")\\\"; if [[ \\\"$mode\\\" == all ]]; then for d in mods/*/; do if [[ -f \\\"${d}modinfo.modi\\\" ]]; then names+=(\\\"$(basename \\\"$d\\\")\\\"); fi; done; fi; if [[ \\\"$mode\\\" == list ]]; then IFS=\\\",;\\\" read -ra names <<< \\\"$list\\\"; fi; for n in \\\"${names[@]}\\\"; do read -r n <<< \\\"$n\\\"; if [[ -z \\\"$n\\\" ]]; then continue; fi; if [[ \\\"$n\\\" == */* || ! -f \\\"mods/$n/modinfo.modi\\\" ]]; then echo \\\"WARNING: mod $n was not found in the mods folder, skipping it\\\"; continue; fi; if [[ \\\"$out\\\" == *\\\"$q$n$q\\\"* ]]; then continue; fi; echo \\\"Mod enabled: $n\\\"; if [[ -n \\\"$out\\\" ]]; then out=\\\"$out, \\\"; fi; out=\\\"$out$q$n$q\\\"; done; if [[ -z \\\"$out\\\" ]]; then echo \\\"No mods enabled\\\"; fi; echo \\\"{ ${q}loadOrder${q}: [ $out ] }\\\" > server_data/modlist.json\" \"wf2\" \"{{$FullBaseDir}}\" \"{{ModMode}}\" \"{{ModList}}\"",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Track Rotation",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"cd \\\"$1\\\" || exit 1; echo \\\"Track list: $2.becl\\\"; if [[ \\\"$2\\\" == event_loop && ! -s server_data/event_loop.becl ]]; then echo \\\"ERROR: Track Rotation is set to your own file, but server_data/event_loop.becl is missing\\\"; exit 1; fi; if [[ \\\"$2\\\" != panel_loop ]]; then exit 0; fi; laps=\\\"$4\\\"; time=\\\"$5\\\"; players=\\\"$6\\\"; bots=\\\"$7\\\"; mode=\\\"$8\\\"; weather=\\\"$9\\\"; if [[ ! \\\"$players\\\" =~ ^([1-9]|1[0-9]|2[0-4])$ ]]; then echo \\\"WARNING: Grid Size has no usable value ($players), using 24\\\"; players=24; fi; for v in \\\"$laps\\\" \\\"$time\\\" \\\"$bots\\\"; do if [[ ! \\\"$v\\\" =~ ^[0-9]+$ ]]; then echo \\\"ERROR: Laps, Time Limit and Bots have to be whole numbers\\\"; exit 1; fi; done; b=\\\"$(printf \\\"%b\\\" \\\"\\x5c\\\")\\\"; weather=\\\"${weather//\\\"$b\\\"//}\\\"; re=\\\"^[A-Za-z0-9_./ -]*$\\\"; if [[ ! \\\"$weather\\\" =~ $re ]]; then echo \\\"ERROR: Weather File has characters that do not belong in a file path\\\"; exit 1; fi; q=\\\"$(printf \\\"%b\\\" \\\"\\x22\\\")\\\"; out=\\\"\\\"; IFS=\\\",;\\\" read -ra tracks <<< \\\"$3\\\"; for t in \\\"${tracks[@]}\\\"; do read -r t <<< \\\"$t\\\"; if [[ -z \\\"$t\\\" ]]; then continue; fi; if [[ ! \\\"$t\\\" =~ ^[A-Za-z0-9_.-]+$ ]]; then echo \\\"ERROR: $t is not a valid track id\\\"; exit 1; fi; if [[ -n \\\"$out\\\" ]]; then out=\\\"$out, \\\"; fi; out=\\\"$out{ ${q}level${q}: [ { ${q}level id${q}: ${q}$t${q}, ${q}weather path${q}: ${q}$weather${q}, ${q}ai set path${q}: ${q}runtime/career/ai-class-all.aist${q}, ${q}game mode id${q}: ${q}$mode${q} } ], ${q}rules${q}: [ { ${q}laps${q}: $laps, ${q}time limit${q}: $time, ${q}max number of participants${q}: $players, ${q}flags${q}: ${q}${q}, ${q}car reset delay (seconds)${q}: 2, ${q}vehicle damage id${q}: ${q}${q} } ], ${q}car restriction${q}: [], ${q}bot count${q}: $bots }\\\"; echo \\\"Track in rotation: $t\\\"; done; if [[ -z \\\"$out\\\" ]]; then echo \\\"ERROR: Track Rotation is set to the panel list, but Tracks is empty\\\"; exit 1; fi; echo \\\"{ ${q}events${q}: [ $out ] }\\\" > server_data/panel_loop.becl\" \"wf2\" \"{{$FullBaseDir}}\" \"{{TrackRotation}}\" \"{{Tracks}}\" \"{{RaceLaps}}\" \"{{RaceTimeLimit}}\" \"{{$MaxUsers}}\" \"{{RaceBots}}\" \"{{RaceMode}}\" \"{{RaceWeather}}\"",
+        "SkipOnFailure": false
+    }
+]
