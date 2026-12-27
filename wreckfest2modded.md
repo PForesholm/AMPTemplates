@@ -6,7 +6,7 @@ With the official template the console stayed empty for me, and Workshop mods go
 - Workshop mods straight from the AMP store
 - track list in the panel and admins with one console command, no file editing
 
-Linux only, x86-64. I haven't tried it on ARM.
+Made and tested on AMP 2. Linux only, x86-64. I haven't tried it on ARM.
 
 It uses the `cubecoders/ampbase:wine-stable` container, AMP picks that by itself. If you run without containers you need Wine in `/usr/bin/wine` and Python 3.9 or newer.
 
