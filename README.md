@@ -12,6 +12,6 @@ Made and tested on AMP 2.
 
 Go to Configuration > Instance Deployment > Configuration Repositories and add `PForesholm/AMPTemplates:main`. Hit Fetch, refresh the browser and the templates show up when you create an instance.
 
-When there's a new version: Fetch, refresh, stop the server and run Update in the instance.
+When there's a new version: Fetch, refresh, stop the server and run Update in the instance. Don't skip the Update, Fetch alone doesn't bring the new console script.
 
 MIT, see LICENSE. Based on the official [AMPTemplates](https://github.com/CubeCoders/AMPTemplates).

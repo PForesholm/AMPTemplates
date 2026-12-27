@@ -66,6 +66,8 @@ Watch it once and make sure the server doesn't start before the update is done. 
 
 The game only writes to a Windows console window and AMP can't read that. `wf2console.py` makes a copy of the exe (`Wreckfest2-console.exe`) with one byte changed, so that Wine treats it as a console program. Then it runs the copy in a pty and passes the text both ways. The original exe isn't touched, and the copy is made again after a game update.
 
+When you stop the server from the panel, the game gets asked to close and the console says `Stopping the server...`.
+
 There are no game files in this repo. The script is inside `wreckfest2moddedupdates.json` and Update puts it on the server.
 
 ## Problems
@@ -73,6 +75,7 @@ There are no game files in this repo. The script is inside `wreckfest2moddedupda
 - 300E when joining: different version of the mod, see Mods above
 - `WARNING: mods/... was put there by hand`: there's already a folder with that name and I don't overwrite it. Delete it if you want the Workshop version
 - `ERROR: Wine was not found`: use the container mentioned above
+- `WinHTTP error 12157` at start: I got this in a new instance with an older version of the template. Stop the whole instance in AMP, not just the game, and start it again
 - other `ERROR` lines at start: the message tells which setting to fix
 - console text missing: `server_data/console-raw.log` has the raw console output from the last start (only the first 256 KB). It can also have player names, Steam IDs and whatever you typed, so check it before sharing
 
