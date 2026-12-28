@@ -46,7 +46,7 @@ To make someone admin, start the server and type `role STEAMID,admin` in the con
 
 In the panel you type commands without the slash: `help`, `status`, `message Hello`. In the game chat admins use it: `/help`.
 
-In the panel use the AMP restart button, the console doesn't pass `restart` to the game. An admin can also type `/restart` in the game chat and the console keeps working. Mod and track changes made in the panel only load when you restart from AMP.
+Restart from the AMP button. `restart` is turned off, both in the panel console and in the game chat, because AMP loses the server if the game restarts itself.
 
 What you type stays visible in the console, passwords too.
 
@@ -64,7 +64,7 @@ Watch it once and make sure the server doesn't start before the update is done. 
 
 ## How the console works
 
-The game only writes to a Windows console window and AMP can't read that. `wf2console.py` makes a copy of the exe (`Wreckfest2-console.exe`) with one byte changed, so that Wine treats it as a console program. Then it runs the copy in a pty and passes the text both ways. The original exe isn't touched, and the copy is made again after a game update.
+The game only writes to a Windows console window and AMP can't read that. `wf2console.py` makes a copy of the exe (`Wreckfest2-console.exe`) with two bytes changed: one so that Wine treats it as a console program, one to turn off `restart`. Then it runs the copy in a pty and passes the text both ways. The original exe isn't touched, and the copy is made again after a game update.
 
 When you stop the server from the panel, the game gets asked to close and the console says `Stopping the server...`.
 
