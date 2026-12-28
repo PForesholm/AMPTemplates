@@ -46,7 +46,7 @@ To make someone admin, start the server and type `role STEAMID,admin` in the con
 
 In the panel you type commands without the slash: `help`, `status`, `message Hello`. In the game chat admins use it: `/help`.
 
-Restart from the AMP button, not with `restart` or `/restart`. AMP can lose track of the server if the game restarts itself, so the panel console doesn't pass that one through.
+In the panel use the AMP restart button, the console doesn't pass `restart` to the game. An admin can also type `/restart` in the game chat and the console keeps working. Mod and track changes made in the panel only load when you restart from AMP.
 
 What you type stays visible in the console, passwords too.
 
