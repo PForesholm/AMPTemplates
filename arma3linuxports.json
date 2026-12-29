@@ -1,0 +1,43 @@
+[
+    {
+        "Protocol": "UDP",
+        "Port": 2302,
+        "Ref": "GamePort",
+        "Name": "Game Port",
+        "Description": "Port for game traffic",
+        "ChildPorts": [
+            {
+                "Protocol": "UDP",
+                "Port": 2303,
+                "Offset": 1,
+                "Ref": "QueryPort",
+                "Name": "Query Port",
+                "Description": "Port for Steam query traffic"
+            },
+            {
+                "Protocol": "UDP",
+                "Port": 2304,
+                "Offset": 2,
+                "Ref": "SteamPort",
+                "Name": "Steam Port",
+                "Description": "Port for Steam traffic"
+            },
+            {
+                "Protocol": "UDP",
+                "Port": 2305,
+                "Offset": 3,
+                "Ref": "ReservedPort",
+                "Name": "Reserved Port",
+                "Description": "Port reserved for VON traffic"
+            },
+            {
+                "Protocol": "UDP",
+                "Port": 2306,
+                "Offset": 4,
+                "Ref": "BattlEyePort",
+                "Name": "BattlEye Port",
+                "Description": "Reserved by the game. Only used if BattlEye is enabled"
+            }
+        ]
+    }
+]

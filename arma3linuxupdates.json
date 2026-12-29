@@ -1,0 +1,205 @@
+[
+    {
+        "UpdateStageName": "SteamCMD Download",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "233780",
+        "UpdateSourceArgs": "107410",
+        "UpdateSourceVersion": "public",
+        "UpdateSourceConditionSetting": "ServerBranch",
+        "UpdateSourceConditionValue": "public",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "SteamCMD Download",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "233780",
+        "UpdateSourceArgs": "107410",
+        "UpdateSourceVersion": "profiling",
+        "UpdateSourceConditionSetting": "ServerBranch",
+        "UpdateSourceConditionValue": "profiling",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "SteamCMD Download",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "233780",
+        "UpdateSourceArgs": "107410",
+        "UpdateSourceVersion": "creatordlc",
+        "UpdateSourceConditionSetting": "ServerBranch",
+        "UpdateSourceConditionValue": "creatordlc",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "SteamCMD Download",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "233780",
+        "UpdateSourceArgs": "107410",
+        "UpdateSourceVersion": "contact",
+        "UpdateSourceConditionSetting": "ServerBranch",
+        "UpdateSourceConditionValue": "contact",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "SteamCMD Creator DLC Download",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "233780",
+        "UpdateSourceArgs": "107410",
+        "UpdateSourceVersion": "creatordlc",
+        "UpdateSourceConditionSetting": "ServerBranch",
+        "UpdateSourceConditionValue": "creatordlc-profiling",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "SteamCMD Performance Profiling Download",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "233780",
+        "UpdateSourceArgs": "107410",
+        "UpdateSourceTarget": ".profiling",
+        "UpdateSourceVersion": "profiling",
+        "UpdateSourceConditionSetting": "ServerBranch",
+        "UpdateSourceConditionValue": "creatordlc-profiling",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "SteamCMD Download",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "233780",
+        "UpdateSourceArgs": "107410",
+        "UpdateSourceVersion": "legacy",
+        "UpdateSourceConditionSetting": "ServerBranch",
+        "UpdateSourceConditionValue": "legacy",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "SteamCMD Download",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "233780",
+        "UpdateSourceArgs": "107410",
+        "UpdateSourceVersion": "legacycontact",
+        "UpdateSourceConditionSetting": "ServerBranch",
+        "UpdateSourceConditionValue": "legacycontact",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "SteamCMD Download",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "233780",
+        "UpdateSourceArgs": "107410",
+        "UpdateSourceVersion": "legacyports",
+        "UpdateSourceConditionSetting": "ServerBranch",
+        "UpdateSourceConditionValue": "legacyports",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "SteamCMD Download",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "233780",
+        "UpdateSourceArgs": "107410",
+        "UpdateSourceVersion": "rc",
+        "UpdateSourceConditionSetting": "ServerBranch",
+        "UpdateSourceConditionValue": "rc",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "SteamCMD Download",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "233780",
+        "UpdateSourceArgs": "107410",
+        "UpdateSourceVersion": "creatordlcrc",
+        "UpdateSourceConditionSetting": "ServerBranch",
+        "UpdateSourceConditionValue": "creatordlcrc",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Steamworks SDK Download",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "1007",
+        "UpdateSourceTarget": "{{$FullRootDir}}1007",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Performance Profiling Binary Copy",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "CopyFilePath",
+        "UpdateSourceData": "{{$FullBaseDir}}arma3server_x64",
+        "UpdateSourceArgs": "{{$FullRootDir}}.profiling/arma3server_x64",
+        "OverwriteExistingFiles": true,
+        "UpdateSourceConditionSetting": "ServerBranch",
+        "UpdateSourceConditionValue": "creatordlc-profiling",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Server Config Template",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"[ -f arma3/233780/AMP_server.cfg ] || { echo Ly8gRE8gTk9UIGVkaXQgc2VydmVyLmNmZyBkaXJlY3RseQovLyBBTVBfc2VydmVyLmNmZyBjb250cm9scyBzZXJ2ZXIuY2ZnLiBFZGl0IEFNUF9zZXJ2ZXIuY2ZnIGlmIHlvdSB3YW50IHRvIGFkZCBvciBjaGFuZ2UgY2VydGFpbiBzZXR0aW5ncwovLyBOT1RFOgovLyAtIERPIE5PVCBjaGFuZ2UgdmFsdWVzIGluIGRvdWJsZSBjdXJseSBicmFjZXMsIGllIHt7fX0uIFRoZXkgYXJlIHNldCBlaXRoZXIgdmlhIHRoZSBBTVAgVUkKLy8gICBvciBhcmUgY29udHJvbGxlZCBieSBBTVAgaXRzZWxmIChpbiBwYXJ0aWN1bGFyLCBwb3J0cykKLy8gLSBPdGhlciBzZXR0aW5ncyBjYW4gYmUgY2hhbmdlZCBvciBhZGRlZCBhcyBuZWVkZWQgLSBzZWUgdGhlIHNlY29uZCBzZWN0aW9uIGJlbG93CgovLyBGdWxsIGluZm9ybWF0aW9uIG9uIHNldHRpbmdzIGlzIGF2YWlsYWJsZSBhdCBodHRwczovL2NvbW11bml0eS5iaXN0dWRpby5jb20vd2lraS9Bcm1hXzM6X1NlcnZlcl9Db25maWdfRmlsZQoKLy8gKioqKioqKgovLyBTRVRUSU5HUyBDT05UUk9MTEVEIEJZIEFNUCAtIERPIE5PVCBUT1VDSCBUSEVTRSEhIQovLyAqKioqKioqCmhvc3RuYW1lID0gInt7aG9zdG5hbWV9fSI7CnBhc3N3b3JkID0gInt7cGFzc3dvcmR9fSI7CnBhc3N3b3JkQWRtaW4gPSAie3twYXNzd29yZEFkbWlufX0iOwpzZXJ2ZXJDb21tYW5kUGFzc3dvcmQgPSAie3tzZXJ2ZXJDb21tYW5kUGFzc3dvcmR9fSI7CmFkbWluc1tdID0geyB7e2FkbWluc319IH07CmhlYWRsZXNzQ2xpZW50c1tdID0geyB7e2hlYWRsZXNzQ2xpZW50c319IH07CmxvY2FsQ2xpZW50W10gPSB7IHt7bG9jYWxDbGllbnR9fSB9Owpsb2dGaWxlID0gInNlcnZlcl9jb25zb2xlLmxvZyI7Cm1vdGRbXSA9IHsge3ttb3RkfX0gfTsKbW90ZEludGVydmFsID0ge3ttb3RkSW50ZXJ2YWx9fTsKbWF4UGxheWVycyA9IHt7bWF4UGxheWVyc319OwpraWNrRHVwbGljYXRlID0ge3traWNrRHVwbGljYXRlfX07CnZlcmlmeVNpZ25hdHVyZXMgPSB7e3ZlcmlmeVNpZ25hdHVyZXN9fTsKYWxsb3dlZEZpbGVQYXRjaGluZyA9IHt7YWxsb3dlZEZpbGVQYXRjaGluZ319OwpmaWxlUGF0Y2hpbmdFeGNlcHRpb25zW10gPSB7IHt7ZmlsZVBhdGNoaW5nRXhjZXB0aW9uc319IH07CnJlcXVpcmVkQnVpbGQgPSB7e3JlcXVpcmVkQnVpbGR9fTsKbG9vcGJhY2sgPSB7e2xvb3BiYWNrfX07CnVwbnAgPSB7e3VwbnB9fTsKc2tpcExvYmJ5ID0ge3tza2lwTG9iYnl9fTsKdm90ZU1pc3Npb25QbGF5ZXJzID0ge3t2b3RlTWlzc2lvblBsYXllcnN9fTsKdm90ZVRocmVzaG9sZCA9IHt7dm90ZVRocmVzaG9sZH19Owpmb3JjZVJvdG9yTGliU2ltdWxhdGlvbiA9IHt7Zm9yY2VSb3RvckxpYlNpbXVsYXRpb259fTsKZGlzYWJsZVZvTiA9IHt7ZGlzYWJsZVZvTn19Owp2b25Db2RlYyA9IHt7dm9uQ29kZWN9fTsKdm9uQ29kZWNRdWFsaXR5ID0ge3t2b25Db2RlY1F1YWxpdHl9fTsKcGVyc2lzdGVudCA9IHt7cGVyc2lzdGVudH19Owp0aW1lU3RhbXBGb3JtYXQgPSAie3t0aW1lU3RhbXBGb3JtYXR9fSI7CkJhdHRsRXllID0gMTsKYWxsb3dlZExvYWRGaWxlRXh0ZW5zaW9uc1tdID0geyB7e2FsbG93ZWRMb2FkRmlsZUV4dGVuc2lvbnN9fSB9OwphbGxvd2VkUHJlcHJvY2Vzc0ZpbGVFeHRlbnNpb25zW10gPSB7IHt7YWxsb3dlZFByZXByb2Nlc3NGaWxlRXh0ZW5zaW9uc319IH07CmFsbG93ZWRIVE1MTG9hZEV4dGVuc2lvbnNbXSA9IHsge3thbGxvd2VkSFRNTExvYWRFeHRlbnNpb25zfX0gfTsKZW5hYmxlUGxheWVyRGlhZyA9IHt7ZW5hYmxlUGxheWVyRGlhZ319OwpkcmF3aW5nSW5NYXAgPSB7e2RyYXdpbmdJbk1hcH19OwphbGxvd1Byb2ZpbGVHbGFzc2VzID0ge3thbGxvd1Byb2ZpbGVHbGFzc2VzfX07CmZvcmNlZERpZmZpY3VsdHkgPSAie3tmb3JjZWREaWZmaWN1bHR5fX0iOwpkaXNjb25uZWN0VGltZW91dCA9IHt7ZGlzY29ubmVjdFRpbWVvdXR9fTsKbWF4RGVzeW5jID0ge3ttYXhEZXN5bmN9fTsKbWF4UGluZyA9IHt7bWF4UGluZ319OwptYXhQYWNrZXRMb3NzID0ge3ttYXhQYWNrZXRMb3NzfX07CmtpY2tDbGllbnRzT25TbG93TmV0d29ya1tdID0geyB7e2tpY2tQaW5nfX0se3traWNrTG9zc319LHt7a2lja0Rlc3luY319LHt7a2lja1RpbWVvdXR9fSB9OyAKa2lja1RpbWVvdXRbXSA9IHsgeyAwLHt7a2lja01hbnVhbH19IH0sIHsgMSx7e2tpY2tDb25uZWN0aXZpdHl9fSB9LCB7IDIse3traWNrQmF0dGxFeWV9fSB9LCB7IDMse3traWNrSGFybWxlc3N9fSB9IH07CnZvdGluZ1RpbWVPdXRbXSA9IHsge3t2b3RpbmdUaW1lT3V0fX0gfTsJCnJvbGVUaW1lT3V0W10gPSB7IHt7cm9sZVRpbWVPdXR9fSB9OwpicmllZmluZ1RpbWVPdXRbXSA9IHsge3ticmllZmluZ1RpbWVPdXR9fSB9OwkKZGVicmllZmluZ1RpbWVPdXRbXSA9IHsge3tkZWJyaWVmaW5nVGltZU91dH19IH07CmxvYmJ5SWRsZVRpbWVvdXQgPSB7e2xvYmJ5SWRsZVRpbWVvdXR9fTsKYXJtYVVuaXRzVGltZW91dCA9IHt7YXJtYVVuaXRzVGltZW91dH19OwpvblVzZXJDb25uZWN0ZWQgPSAie3tvblVzZXJDb25uZWN0ZWR9fSI7Cm9uVXNlckRpc2Nvbm5lY3RlZCA9ICJ7e29uVXNlckRpc2Nvbm5lY3RlZH19IjsKZG91YmxlSWREZXRlY3RlZCA9ICJ7e2RvdWJsZUlkRGV0ZWN0ZWR9fSI7Cm9uVXNlcktpY2tlZCA9ICJ7e29uVXNlcktpY2tlZH19IjsKb25VbnNpZ25lZERhdGEgPSAie3tvblVuc2lnbmVkRGF0YX19IjsKb25IYWNrZWREYXRhID0gInt7b25IYWNrZWREYXRhfX0iOwpvbkRpZmZlcmVudERhdGEgPSAie3tvbkRpZmZlcmVudERhdGF9fSI7CmF1dG9TZWxlY3RNaXNzaW9uID0ge3thdXRvU2VsZWN0TWlzc2lvbn19OwpyYW5kb21NaXNzaW9uT3JkZXIgPSB7e3JhbmRvbU1pc3Npb25PcmRlcn19OwpzdGF0aXN0aWNzRW5hYmxlZCA9IHt7c3RhdGlzdGljc0VuYWJsZWR9fTsKY2FsbEV4dFJlcG9ydExpbWl0ID0ge3tjYWxsRXh0UmVwb3J0TGltaXR9fTsKemV1c0NvbXBvc2l0aW9uU2NyaXB0TGV2ZWwgPSB7e3pldXNDb21wb3NpdGlvblNjcmlwdExldmVsfX07CnN0ZWFtUHJvdG9jb2xNYXhEYXRhU2l6ZSA9IHt7c3RlYW1Qcm90b2NvbE1heERhdGFTaXplfX07CmNsYXNzIEFkdmFuY2VkT3B0aW9ucwp7CglMb2dPYmplY3ROb3RGb3VuZCA9IHt7TG9nT2JqZWN0Tm90Rm91bmR9fTsKCVNraXBEZXNjcmlwdGlvblBhcnNpbmcgPSB7e1NraXBEZXNjcmlwdGlvblBhcnNpbmd9fTsKCWlnbm9yZU1pc3Npb25Mb2FkRXJyb3JzID0ge3tpZ25vcmVNaXNzaW9uTG9hZEVycm9yc319OwogICAgcXVldWVTaXplTG9nRyA9IHt7cXVldWVTaXplTG9nR319Owp9OwoKLy8gKioqKioqKgovLyBVU0VSIENPTkZJR1VSQUJMRSBTRVRUSU5HUyAtIENIQU5HRS9BREQgQURESVRJT05BTCBTRVRUSU5HUyBIRVJFCi8vICoqKioqKioKCi8vIE5vdGUgdGhhdCBhbnkgbGluZXMgYmVsb3cgdGhhdCBiZWdpbiB3aXRoIC8vIGFyZSBjb21tZW50ZWQgb3V0IGFuZCB3aWxsIG5vdCBiZSBhcHBsaWVkIGJ5IHRoZSBzZXJ2ZXIKLy8gUmVtb3ZlIHRoZSAvLyBmcm9tIHRoZSBiZWdpbm5pbmcgb2YgYW55IGxpbmUgdGhhdCB5b3Ugd2FudCB0byBhcHBseQoKLy8gVk9USU5HCi8vYWxsb3dlZFZvdGVDbWRzW10gPSB7IHsgImtpY2siLCBmYWxzZSwgZmFsc2UsIDAuNzUgfSB9OwovL2FsbG93ZWRWb3RlZEFkbWluQ21kc1tdID0geyB7ICJtaXNzaW9uIiwgdHJ1ZSwgdHJ1ZSB9IH07CgovLyBJTkdBTUUgU0VUVElOR1MKLy9hbGxvd2VkSFRNTExvYWRVUklzW10gPSB7fTsKCi8vIE1JU1NJT05TIENZQ0xFCi8vY2xhc3MgTWlzc2lvbnMge307CQkJLy8gQW4gZW1wdHkgTWlzc2lvbnMgY2xhc3MgbWVhbnMgdGhlcmUgd2lsbCBiZSBubyBtaXNzaW9uIHJvdGF0aW9uCi8vIE9SCi8vY2xhc3MgTWlzc2lvbnMgICAgICAgICAgICAgICAgLy8gQSBmdWxsIGxpc3Qgb2YgZGVmYXVsdCBtaXNzaW9ucyBpcyBhdCBodHRwczovL2NvbW11bml0eS5iaXN0dWRpby5jb20vd2lraS9Bcm1hXzM6X01QX01pc3Npb25fTmFtZXMKLy97Ci8vCWNsYXNzIE1pc3Npb24wMQovLwl7Ci8vCQl0ZW1wbGF0ZSA9IE1QX01hcmtzbWVuXzAxLkFsdGlzOwovLwkJZGlmZmljdWx0eSA9ICJWZXRlcmFuIjsKLy8JCWNsYXNzIFBhcmFtcyB7fTsKLy8JfTsKLy8JY2xhc3MgTWlzc2lvbjAyCi8vCXsKLy8JCXRlbXBsYXRlID0gTVBfRW5kX0dhbWVfMDEuQWx0aXM7Ci8vCQlkaWZmaWN1bHR5ID0gIlZldGVyYW4iOwovLwkJY2xhc3MgUGFyYW1zIHt9OwovLwl9OwovL307Ci8vbWlzc2lvbldoaXRlbGlzdFtdID0ge307CS8vIEFuIGVtcHR5IHdoaXRlbGlzdCBtZWFucyB0aGVyZSBpcyBubyByZXN0cmljdGlvbiBvbiB3aGF0IG1pc3Npb25zIGFyZSBhdmFpbGFibGUKCi8vIE9USEVSIE9QVElPTlMKLy9kaXNhYmxlQ2hhbm5lbHNbXSA9IHt9Owo= | base64 -d > arma3/233780/AMP_server.cfg.tmp && mv -f arma3/233780/AMP_server.cfg.tmp arma3/233780/AMP_server.cfg; }\"",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Set Executable Flag",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"chmod +x arma3/233780/arma3server*\"",
+        "SkipOnFailure": true
+    },
+    {
+        "UpdateStageName": "Link BattlEye Setting",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"f=arma3/233780/AMP_server.cfg; sed -i -E 's/^[[:space:]]*BattlEye[[:space:]]*=.*$/BattlEye = \\x7b\\x7bBattlEye\\x7d\\x7d;/' $f && { grep -q '^BattlEye = ' $f || printf '\\nBattlEye = \\173\\173BattlEye\\175\\175;\\n' >> $f; }\"",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Write Basic Config File",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"[ -f arma3/233780/basic.cfg ] || { echo Ly8gYmFzaWMuY2ZnCgovLyBUaGlzIGZpbGUgaXMgdG8gZmluZS10dW5lIG5ldHdvcmsgcGVyZm9ybWFuY2UuCgovLyBGdWxsIGluZm9ybWF0aW9uIG9uIHJlbGV2YW50IHNldHRpbmdzIGlzIGF2YWlsYWJsZSBhdCBodHRwczovL2NvbW11bml0eS5iaXN0dWRpby5jb20vd2lraS9Bcm1hXzM6X0Jhc2ljX1NlcnZlcl9Db25maWdfRmlsZQoKLy8gTm90ZSB0aGF0IGFueSBsaW5lcyBiZWxvdyB0aGF0IGJlZ2luIHdpdGggLy8gYXJlIGNvbW1lbnRlZCBvdXQgYW5kIHdpbGwgbm90IGJlIGFwcGxpZWQgYnkgdGhlIHNlcnZlcgovLyBSZW1vdmUgdGhlIC8vIGZyb20gdGhlIGJlZ2lubmluZyBvZiBhbnkgbGluZSB0aGF0IHlvdSB3YW50IHRvIGFwcGx5CgovL01pbkJhbmR3aWR0aCA9IDEzMTA3MjsJCQkvLyBCYW5kd2lkdGggdGhlIHNlcnZlciBpcyBndWFyYW50ZWVkIHRvIGhhdmUgKGluIGJwcykuIFRoaXMgdmFsdWUgaGVscHMgc2VydmVyIHRvIGVzdGltYXRlIGJhbmR3aWR0aCBhdmFpbGFibGUuIEluY3JlYXNpbmcgaXQgdG8gdG9vIG9wdGltaXN0aWMgdmFsdWVzIGNhbiBpbmNyZWFzZSBsYWcgYW5kIENQVSBsb2FkLCBhcyB0b28gbWFueSBtZXNzYWdlcyB3aWxsIGJlIHNlbnQgYnV0IGRpc2NhcmRlZC4gRGVmYXVsdDogMTMxMDcyCi8vTWF4QmFuZHdpZHRoID0gMTAwMDAwMDAwMDA7CQkvLyBCYW5kd2lkdGggdGhlIHNlcnZlciBpcyBndWFyYW50ZWVkIHRvIG5ldmVyIGhhdmUuIFRoaXMgdmFsdWUgaGVscHMgdGhlIHNlcnZlciB0byBlc3RpbWF0ZSBiYW5kd2lkdGggYXZhaWxhYmxlLgoKLy9NYXhNc2dTZW5kID0gMTI4OwkJCQkvLyBNYXhpbXVtIG51bWJlciBvZiBtZXNzYWdlcyB0aGF0IGNhbiBiZSBzZW50IGluIG9uZSBzaW11bGF0aW9uIGN5Y2xlLiBJbmNyZWFzaW5nIHRoaXMgdmFsdWUgY2FuIGRlY3JlYXNlIGxhZyBvbiBoaWdoIHVwbG9hZCBiYW5kd2lkdGggc2VydmVycy4gRGVmYXVsdDogMTI4Ci8vTWF4U2l6ZUd1YXJhbnRlZWQgPSA1MTI7CQkvLyBNYXhpbXVtIHNpemUgb2YgZ3VhcmFudGVlZCBwYWNrZXQgaW4gYnl0ZXMgKHdpdGhvdXQgaGVhZGVycykuIFNtYWxsIG1lc3NhZ2VzIGFyZSBwYWNrZWQgdG8gbGFyZ2VyIGZyYW1lcy4gR3VhcmFudGVlZCBtZXNzYWdlcyBhcmUgdXNlZCBmb3Igbm9uLXJlcGV0aXRpdmUgZXZlbnRzIGxpa2Ugc2hvb3RpbmcuIERlZmF1bHQ6IDUxMgovL01heFNpemVOb25ndWFyYW50ZWVkID0gMjU2OwkJLy8gTWF4aW11bSBzaXplIG9mIG5vbi1ndWFyYW50ZWVkIHBhY2tldCBpbiBieXRlcyAod2l0aG91dCBoZWFkZXJzKS4gTm9uLWd1YXJhbnRlZWQgbWVzc2FnZXMgYXJlIHVzZWQgZm9yIHJlcGV0aXRpdmUgdXBkYXRlcyBsaWtlIHNvbGRpZXIgb3IgdmVoaWNsZSBwb3NpdGlvbi4gSW5jcmVhc2luZyB0aGlzIHZhbHVlIG1heSBpbXByb3ZlIGJhbmR3aWR0aCByZXF1aXJlbWVudCwgYnV0IGl0IG1heSBpbmNyZWFzZSBsYWcuIERlZmF1bHQ6IDI1NgoKLy9NaW5FcnJvclRvU2VuZCA9IDAuMDAxOwkJCS8vIE1pbmltYWwgZXJyb3IgdG8gc2VuZCB1cGRhdGVzIGFjcm9zcyBuZXR3b3JrLiBVc2luZyBhIHNtYWxsZXIgdmFsdWUgY2FuIG1ha2UgdW5pdHMgb2JzZXJ2ZWQgYnkgYmlub2N1bGFycyBvciBzbmlwZXIgcmlmbGUgdG8gbW92ZSBzbW9vdGhlci4gRGVmYXVsdDogMC4wMDEKLy9NaW5FcnJvclRvU2VuZE5lYXIgPSAwLjAxOwkJLy8gTWluaW1hbCBlcnJvciB0byBzZW5kIHVwZGF0ZXMgYWNyb3NzIG5ldHdvcmsgZm9yIG5lYXIgdW5pdHMuIFVzaW5nIGxhcmdlciB2YWx1ZSBjYW4gcmVkdWNlIHRyYWZmaWMgc2VudCBmb3IgbmVhciB1bml0cy4gVXNlZCB0byBjb250cm9sIGNsaWVudCB0byBzZXJ2ZXIgdHJhZmZpYyBhcyB3ZWxsLiBEZWZhdWx0OiAwLjAxCgovL01heEN1c3RvbUZpbGVTaXplID0gMDsJCQkvLyAoYnl0ZXMpIFVzZXJzIHdpdGggY3VzdG9tIGZhY2Ugb3IgY3VzdG9tIHNvdW5kIGxhcmdlciB0aGFuIHRoaXMgc2l6ZSBhcmUga2lja2VkIHdoZW4gdHJ5aW5nIHRvIGNvbm5lY3QuCg== | base64 -d > arma3/233780/basic.cfg.tmp && mv -f arma3/233780/basic.cfg.tmp arma3/233780/basic.cfg; }\"",
+        "SkipOnFailure": true
+    },
+    {
+        "UpdateStageName": "Create Server Parameters File",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceArgs": "{{$FullBaseDir}}parameters.txt",
+        "OverwriteExistingFiles": false
+    },
+    {
+        "UpdateStageName": "Create Headless Client Parameters File",
+        "UpdateSourcePlatform": "All",
+        "UpdateSource": "CreateFile",
+        "UpdateSourceArgs": "{{$FullBaseDir}}hc_parameters.txt",
+        "OverwriteExistingFiles": false
+    },
+    {
+        "UpdateStageName": "Write Mod Script",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "-c \"echo IyEvYmluL2Jhc2gKCk1vZERpckZvcm1hdD0iJDEiCgpjZCAuL2FybWEzLzIzMzc4MAoKd29ya3Nob3BEaXI9Ii4vc3RlYW1hcHBzL3dvcmtzaG9wL2NvbnRlbnQvMTA3NDEwIgoKaWYgWyAtZCAiJHdvcmtzaG9wRGlyIiBdOyB0aGVuCiAgZWNobyAiQ29udmVydGluZyBhbmQgbGlua2luZyBtb2RzIgoKICAjIENvbnZlcnQgdXBwZXJjYXNlIGZpbGVuYW1lcyB0byBsb3dlcmNhc2UKICBmaW5kICIkd29ya3Nob3BEaXIvIiAtZGVwdGggLW5hbWUgIipbQS1aXSoiIC1wcmludDAgfCBcCiAgICB4YXJncyAtMCAtSSB7fSBiYXNoIC1jICJtdiBcInt9XCIgXCJcJChlY2hvIFwie31cIiB8IHNlZCAncyxcKC4qXClcL1woLipcKSxcMVwvXExcMiwnKVwiIiA+L2Rldi9udWxsIDI+JjEKCiAgZmluZCAiJHdvcmtzaG9wRGlyIiAtbWF4ZGVwdGggMSAtbWluZGVwdGggMSAtdHlwZSBkIHwgd2hpbGUgcmVhZCAtciBtb2REaXI7IGRvCiAgICBtb2ROYW1lPSIiCgogICAgIyBFeHRyYWN0IG1vZE5hbWUgZnJvbSBtZXRhLmNwcAogICAgbWV0YUNwcFBhdGg9IiRtb2REaXIvbWV0YS5jcHAiCiAgICBpZiBbIC1mICIkbWV0YUNwcFBhdGgiIF07IHRoZW4KICAgICAgbW9kTmFtZT0kKHNlZCAtbiAncy9eW1s6c3BhY2U6XV0qbmFtZVtbOnNwYWNlOl1dKj1bWzpzcGFjZTpdXSoiXChbXiJdXCtcKSIuKi9cMS9wJyAiJG1ldGFDcHBQYXRoIikKICAgIGZpCgogICAgaWYgWyAteiAiJG1vZE5hbWUiIF07IHRoZW4KICAgICAgIyBGYWxsYmFjazogVHJ5IG1vZC5jcHAgaWYgbWV0YS5jcHAgZG9lcyBub3QgY29udGFpbiBhIG5hbWUKICAgICAgbW9kQ3BwUGF0aD0iJG1vZERpci9tb2QuY3BwIgogICAgICBpZiBbIC1mICIkbW9kQ3BwUGF0aCIgXTsgdGhlbgogICAgICAgIG1vZE5hbWU9JChzZWQgLW4gJ3MvXltbOnNwYWNlOl1dKm5hbWVbWzpzcGFjZTpdXSo9W1s6c3BhY2U6XV0qIlwoW14iXVwrXCkiLiovXDEvcCcgIiRtb2RDcHBQYXRoIikKICAgICAgZmkKCiAgICAgIGlmIFsgLXogIiRtb2ROYW1lIiBdOyB0aGVuCiAgICAgICAgIyBGaW5hbCBmYWxsYmFjazogVHJ5IGZldGNoaW5nIG5hbWUgZnJvbSBTdGVhbSB3b3Jrc2hvcCB3ZWJwYWdlIGlmIG5vIG5hbWUgZm91bmQKICAgICAgICBtb2RJRD0kKGJhc2VuYW1lICIkbW9kRGlyIikKICAgICAgICBtb2ROYW1lPSQod2dldCAtcU8tICJodHRwczovL3N0ZWFtY29tbXVuaXR5LmNvbS93b3Jrc2hvcC9maWxlZGV0YWlscy8/aWQ9JG1vZElEIiB8IFwKICAgICAgICAgIHNlZCAtbiAncy8uKjxkaXYgY2xhc3M9IndvcmtzaG9wSXRlbVRpdGxlIj5cKFtePF0qXCk8XC9kaXY+LiovXDEvcCcgfCBoZWFkIC1uIDEpCgogICAgICAgIGlmIFsgLXogIiRtb2ROYW1lIiBdOyB0aGVuCiAgICAgICAgICBlY2hvICJFcnJvcjogVW5hYmxlIHRvIHJldHJpZXZlIG5hbWUgZm9yIHdvcmtzaG9wIGl0ZW0gJG1vZElELiBTa2lwcGluZyIKICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgZmkKICAgICAgZmkKICAgIGZpCgogICAgIyBTYW5pdGlzZSBtb2ROYW1lCiAgICBtb2ROYW1lPSQoZWNobyAiJG1vZE5hbWUiIHwgdHIgJy8nICctJyB8IHNlZCAncy9eW1s6c3BhY2U6XV0qLy87cy9bWzpzcGFjZTpdXSokLy8nKQoKICAgIGlmIFsgIiRNb2REaXJGb3JtYXQiID0gImZhbHNlIiBdOyB0aGVuCiAgICAgICMgUmVtb3ZlIEBuYW1lIHN5bWxpbmtzCiAgICAgIHJtIC1mICIuL0AkbW9kTmFtZSIgPi9kZXYvbnVsbCAyPiYxCgogICAgICAjIENyZWF0ZSBudW1iZXJlZCBzeW1saW5rcwogICAgICBsbiAtc2YgIiRtb2REaXIiIC4vCiAgICBlbHNlCiAgICAgICMgUmVtb3ZlIG51bWJlcmVkIHN5bWxpbmtzCiAgICAgIHJtIC1mICIuLyQoYmFzZW5hbWUgIiRtb2REaXIiKSIgPi9kZXYvbnVsbCAyPiYxCgogICAgICAjIENyZWF0ZSBAbmFtZSBzeW1saW5rCiAgICAgIGxuIC1zZlQgIiRtb2REaXIiICIuL0AkbW9kTmFtZSIKICAgIGZpCiAgZG9uZQplbHNlCiAgZWNobyAiTm8gbW9kcyB0byBjb252ZXJ0IGFuZCBsaW5rIgpmaQoKZXhpdCAw | base64 -d > managemods.sh.tmp && mv -f managemods.sh.tmp managemods.sh\"",
+        "SkipOnFailure": false
+    },
+    {
+        "UpdateStageName": "Manage Mods",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "./managemods.sh {{ModDirFormat}}",
+        "SkipOnFailure": true
+    }
+]
