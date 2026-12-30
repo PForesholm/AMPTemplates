@@ -1,0 +1,9 @@
+[
+    {
+        "Protocol": "UDP",
+        "Port": 25565,
+        "Name": "Raid Port",
+        "Description": "Port players connect to during a raid",
+        "Ref": "RaidPort"
+    }
+]

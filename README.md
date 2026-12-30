@@ -7,6 +7,8 @@ Templates for [CubeCoders AMP](https://cubecoders.com/AMP). I do this as a hobby
 | [Wreckfest 2](wreckfest2modded.md) | Wreckfest 2 Linux (Mods) - PForesholm | Linux |
 | [Wreckfest 1](wreckfest1linux.md) | Wreckfest 1 Linux (Console) - PForesholm | Linux |
 | [Arma 3](arma3linux.md) | Arma 3 Linux (No BattlEye) - PForesholm | Linux |
+| [SPTushonka 5.0.x](sptushonka.md) (very unfinished) | SPTushonka 5.0.x Linux (Fika Server) - PForesholm | Linux |
+| [SPTushonka 5.0.x headless](sptushonka.md#headless) (very unfinished) | SPTushonka 5.0.x Linux (Fika Headless) - PForesholm | Linux |
 
 Made and tested on AMP 2.
 

@@ -1,0 +1,10 @@
+[
+    {
+        "UpdateStageName": "Headless Client Preparation",
+        "UpdateSourcePlatform": "Linux",
+        "UpdateSource": "Executable",
+        "UpdateSourceData": "/bin/bash",
+        "UpdateSourceArgs": "\"{{$FullRootDir}}headless.sh\" prestart",
+        "SkipOnFailure": false
+    }
+]
