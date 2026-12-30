@@ -226,4 +226,6 @@ There are no game or mod files in this repo. The scripts are inside `sptushonka-
 
 Fika is for non-commercial use only.
 
+The pictures of the templates are put together from the [SPT logo](https://github.com/SP-Tushonka/forge/blob/develop/.github/logo.spt.png) and a [picture in the Fika wiki](https://github.com/project-fika/gitbook-wiki/blob/main/.gitbook/assets/1080p_launchertest2.png) by Project Fika. I made the Fika picture brighter and added the text. They are under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), the same license Fika uses.
+
 Based on the official templates by Greelan in [CubeCoders/AMPTemplates](https://github.com/CubeCoders/AMPTemplates). Not affiliated with CubeCoders, SPTushonka, Project Fika or Battlestate Games.
