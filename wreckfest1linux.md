@@ -1,5 +1,7 @@
 # Wreckfest 1 Linux (Console)
 
+> This is a hobby project. I made it for my own server in my free time and that's where I've tested it, so there can still be bugs.
+
 For the first Wreckfest. With the official template I only saw the log in AMP, commands didn't do anything. This one fixes that.
 
 - you can type commands in the console and see the replies
@@ -7,13 +9,13 @@ For the first Wreckfest. With the official template I only saw the log in AMP, c
 
 Everything else is the same as in the official template: settings, ports and mods.
 
-Made and tested on AMP 2. Linux only, x86-64. I haven't tried it on ARM.
+Made and tested on AMP 2. Linux only, x86-64. No Windows or ARM support.
 
 It uses the `cubecoders/ampbase:wine-stable` container, AMP picks that by itself. If you run without containers you need Wine in `/usr/bin/wine`, `/usr/bin/xvfb-run` and Python 3.9 or newer.
 
 The ports are UDP 33540 (game), TCP and UDP 27015 (Steam) and UDP 27016 (query) unless AMP gives you other ones. Open them in your firewall/router.
 
-To install, add the repo to AMP ([how](README.md)), create an instance from **Wreckfest 1 Linux (Console) - PForesholm**, run Update and start it.
+To install, add the repo to AMP ([how](README.md)), create an instance from **Wreckfest 1 Linux (Console) - PForesholm**, run Update and start it. A new server gets a random **Server Password**, so set your own before you invite people.
 
 ## Commands
 

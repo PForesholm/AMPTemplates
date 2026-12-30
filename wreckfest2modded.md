@@ -1,12 +1,14 @@
 # Wreckfest 2 Linux (Mods)
 
+> This is a hobby project. I made it for my own server in my free time and that's where I've tested it, so there can still be bugs.
+
 With the official template the console stayed empty for me, and Workshop mods got downloaded but never loaded. This one fixes both.
 
 - working console, you see the log and can type commands
 - Workshop mods straight from the AMP store
 - track list in the panel and admins with one console command, no file editing
 
-Made and tested on AMP 2. Linux only, x86-64. I haven't tried it on ARM.
+Made and tested on AMP 2. Linux only, x86-64. No Windows or ARM support.
 
 It uses the `cubecoders/ampbase:wine-stable` container, AMP picks that by itself. If you run without containers you need Wine in `/usr/bin/wine` and Python 3.9 or newer.
 
@@ -29,6 +31,8 @@ Unlisted mods don't show up in the store. Put the ID in Steam Workshop Items (sa
 Everyone joining needs the same version of the mod as the server, otherwise they get "Server checksum mismatch (300E)". Easy to run into with your own mod: join with the Workshop version and move your project out of the game's `mods` folder first.
 
 Everything in the `mods` folder gets loaded by default. If you want your own list and order, set it on the Mods page.
+
+Give your own mods a different folder name than the Workshop mods have. If you replace the folder of an installed Workshop mod with your own, the next start deletes it.
 
 ## Tracks
 

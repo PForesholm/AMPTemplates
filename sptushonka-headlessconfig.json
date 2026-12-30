@@ -113,7 +113,7 @@
         "DisplayName": "Faster Loading",
         "Category": "Logging and Performance:tune",
         "Subcategory": "Performance:speed:2",
-        "Description": "Experimental. Gives the game a few GB more memory so it cleans it up less often. The console tells how long loading took, so you can compare",
+        "Description": "Experimental. Gives the client a few GB more memory so it cleans it up less often. The console tells how long loading took, so you can compare",
         "Keywords": "performance,loading,memory,garbage",
         "FieldName": "FastLoading",
         "InputType": "checkbox",

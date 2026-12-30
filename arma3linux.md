@@ -1,5 +1,7 @@
 # Arma 3 Linux (No BattlEye)
 
+> This is a hobby project. I made it for my own server in my free time and that's where I've tested it, so there can still be bugs.
+
 RCON is part of BattlEye in Arma 3, so RCON doesn't work when BattlEye is off. The official template needs it for the console and the player list. This one doesn't use RCON, so they work without BattlEye.
 
 - BattlEye is off by default
@@ -7,9 +9,9 @@ RCON is part of BattlEye in Arma 3, so RCON doesn't work when BattlEye is off. T
 - player list and player count work
 - you can pick a mission that starts together with the server
 
-Everything else is the same as in the official template: settings, ports and mods.
+Everything else is the same as in the official template, except that the RCON port and password are gone because nothing uses them here.
 
-Made and tested on AMP 2. Linux only, x86-64.
+Made and tested on AMP 2. Linux only, x86-64. No Windows or ARM support.
 
 It uses the `cubecoders/ampbase:debian` container if you run AMP instances in containers, AMP picks that by itself.
 
@@ -49,7 +51,7 @@ Other Arma admin commands work too, and you can leave the `#` out.
 
 Stop and restart the whole server from the AMP buttons, not with `#shutdown` or `#restartserver`. AMP thinks the server crashed and starts it again, so the panel console doesn't pass those through.
 
-You get two lines back. `Sent to Arma` comes right away, `OK` when Arma has done it. If Arma doesn't take the command in 10 seconds it's dropped, so nothing runs by surprise later.
+The answer comes in two parts. `Sent to Arma` comes right away, and `OK` when Arma has done it. With `players` and `say` you get the list or the message instead of `OK`. If Arma doesn't take the command in 10 seconds it's dropped, so nothing runs by surprise later.
 
 What you type stays visible in the console, passwords too.
 
@@ -67,7 +69,7 @@ There are no game files in this repo. The script and the addon are inside `arma3
 
 ## Problems
 
-- `Sent to Arma` but no `OK`: no mission is running, see Startup Mission above
+- `Sent to Arma` but nothing after it: no mission is running, see Startup Mission above
 - `Not accepted`: Arma doesn't know the command or the name
 - the console or the server acts up after a game update: turn off **AMP Console Commands** on the Server page. The server works without it, only the commands are gone
 - BattlEye is still on: `arma3/233780/server.cfg` should have `BattlEye = 0;`. If it doesn't, run Update in the instance
