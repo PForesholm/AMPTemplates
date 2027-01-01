@@ -21,7 +21,7 @@ Meta.Prerequisites=[]
 Meta.ExtraContainerPackages=[]
 Meta.ConfigReleaseState=NotSpecified
 Meta.NoCommercialUsage=True
-Meta.ConfigVersion=7
+Meta.ConfigVersion=8
 Meta.ReleaseNotes=Still very unfinished, expect bugs. Based on the official Fika template by Greelan. Make a new instance for SPT 5.0, do not install it over a 4.x server.
 Meta.BreakingReleaseNotes=
 Meta.AppConfigId=d27f4c0b-61e8-4a7d-9b1c-0f5a83e6c914
@@ -92,7 +92,7 @@ App.ApplicationReadyMode=RegexMatch
 Console.FilterMatchRegex=\e\[(\d+;)*(\d+)?[ABCDHJKfmsu]|\e\[?[?\>\=\da-z]+
 Console.FilterMatchReplacement=
 Console.ThrowawayMessageRegex=
-Console.AppReadyRegex=^(Server has started, happy playing|Server běží, příjemnou zábavu|Serwer wystartował, miłej gry|Sunucu başladı, iyi oyunlar|Server is gestart, veel plezier met spelen|Il server è stato avviato con successo, buona partita|서버가 시작되었습니다, 즐거운 시간 되세요\.|Le serveur a démarré\. Bonne partie!|Сервер увімкнено, приємної гри|Сервер запущен, приятной игры|Ο διακομιστής έχει ξεκινήσει, να έχετε ένα χαρούμενο παιχνίδι|服务端已开启，游戏愉快|El servidor ha sido iniciado, feliz juego|O servidor iniciou\. Bom jogo|Palvelin k\S+ynnistettiin, mukavaa pelaamista|Der Server ist gestartet, viel Spaß beim Spielen|A szerver elindult, jó játékot|Serverul a pornit, joc plăcut|เซิร์ฟเวอร์เริ่มทำงานแล้ว ขอให้สนุกกับเกม|Máy chủ đã khởi chạy, chúc vui vẻ|伺服器已啟動，遊玩愉快)$
+Console.AppReadyRegex=^(.*\bLoaded (\S+ )?certificate\b.*|.*\s/(launcher|client|fika)/\S+\s*)$
 Console.UserJoinRegex=^Started game with session (?<userid>[0-9a-f]{24}) (?!headless_)(?<username>.+?)\s*$
 Console.UserLeaveRegex=^\[Fika Notification Manager\] Deleting client \$?(?<userid>[0-9a-f]{24})\s*$
 Console.UserChatRegex=^$
